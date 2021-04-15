@@ -1,4 +1,4 @@
-# Plugins
+# Create Your Plugin
 
 Cerebro plugin is just a javascript module. All you need is to write a function, that takes one object and call a function from arguments with your results.
 
